@@ -1,0 +1,47 @@
+	IBM Quantum Platform (Composer)
+	
+		 This Program creates two qubits. The qubits store quantum information. One classical bit is created to store one measurement result.
+		
+		Code for creation of bits and Qubits:
+		
+		OPENQASM 3.0; 
+		
+		#include "stdgates.inc";
+		
+		# create two qubits to store quantum information
+		qubit[2] q;
+		
+		# create one classical bit to store  a measurement result
+		bit[1] c;
+		
+		Code for storage:
+		//   1   //
+		
+		OPENQASM 3.0; 
+		
+		#include "stdgates.inc";
+		
+		# create two qubits to store quantum information
+		qubit[2] q;
+		
+		# create one classical bit to store  a measurement result
+		bit[1] c;
+		
+		# measure the qubit
+		c[0] = measure q[0]
+		
+		//   2   //
+		
+		OPENQASM 3.0; 
+		
+		#include "stdgates.inc";
+		
+		# create two qubits to store quantum information
+		qubit[2] q;
+		
+		# create one classical bit to store  a measurement result
+		bit[2] c;
+		
+		# measure the qubit
+		c[0] = measure q[0]
+		c[1] = measure q[1]
